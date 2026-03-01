@@ -1,0 +1,18 @@
+.navbar-swiper {
+  --swiper-pagination-color: #0284c7;
+  --swiper-pagination-bottom: 14px;
+  --swiper-pagination-bullet-inactive-color: #cbd5e1;
+  --swiper-pagination-bullet-inactive-opacity: 1;
+}
+
+.navbar-swiper .swiper-pagination-bullet {
+  width: 32px;
+  height: 5px;
+  border-radius: 9999px;
+  transition: width 0.25s ease, background-color 0.25s ease;
+}
+
+.navbar-swiper .swiper-pagination-bullet-active {
+  width: 56px;
+  background-color: #0284c7;
+}
